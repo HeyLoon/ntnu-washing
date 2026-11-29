@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T20:32:54.415461+08:00",
+  "lastUpdated": "2026-11-30T04:51:39.014685+08:00",
   "dormName": "男二舍",
   "floors": [
     {
@@ -16,8 +16,8 @@
           "name": "2W2",
           "floor": 2,
           "type": "washer",
-          "status": "運轉中",
-          "expectedEndTime": 1795958040000
+          "status": "空機",
+          "expectedEndTime": null
         },
         {
           "name": "2D1",
@@ -49,7 +49,7 @@
           "name": "3D1",
           "floor": 3,
           "type": "dryer",
-          "status": "空機",
+          "status": "運轉中",
           "expectedEndTime": null
         }
       ]
@@ -61,8 +61,8 @@
           "name": "4W1",
           "floor": 4,
           "type": "washer",
-          "status": "運轉中",
-          "expectedEndTime": 1795958544000
+          "status": "空機",
+          "expectedEndTime": null
         },
         {
           "name": "4W2",
@@ -75,7 +75,7 @@
           "name": "4D1",
           "floor": 4,
           "type": "dryer",
-          "status": "運轉中",
+          "status": "空機",
           "expectedEndTime": null
         }
       ]
@@ -87,8 +87,8 @@
           "name": "5W1",
           "floor": 5,
           "type": "washer",
-          "status": "運轉中",
-          "expectedEndTime": 1795957883000
+          "status": "空機",
+          "expectedEndTime": null
         },
         {
           "name": "5W2",
@@ -113,7 +113,7 @@
           "name": "6W1",
           "floor": 6,
           "type": "washer",
-          "status": "空機",
+          "status": "離線",
           "expectedEndTime": null
         },
         {
@@ -139,8 +139,8 @@
           "name": "7W1",
           "floor": 7,
           "type": "washer",
-          "status": "空機",
-          "expectedEndTime": null
+          "status": "運轉中",
+          "expectedEndTime": 1795987162000
         },
         {
           "name": "7W2",
@@ -198,14 +198,14 @@
           "name": "9W2",
           "floor": 9,
           "type": "washer",
-          "status": "運轉中",
-          "expectedEndTime": 1795957161000
+          "status": "空機",
+          "expectedEndTime": null
         },
         {
           "name": "9D1",
           "floor": 9,
           "type": "dryer",
-          "status": "空機",
+          "status": "運轉中",
           "expectedEndTime": null
         }
       ]
@@ -217,8 +217,8 @@
           "name": "10W1",
           "floor": 10,
           "type": "washer",
-          "status": "運轉中",
-          "expectedEndTime": 1795957205000
+          "status": "空機",
+          "expectedEndTime": null
         },
         {
           "name": "10W2",
@@ -231,7 +231,7 @@
           "name": "10D1",
           "floor": 10,
           "type": "dryer",
-          "status": "空機",
+          "status": "運轉結束",
           "expectedEndTime": null
         }
       ]
@@ -276,8 +276,8 @@
           "name": "12W2",
           "floor": 12,
           "type": "washer",
-          "status": "運轉中",
-          "expectedEndTime": 1795955555000
+          "status": "空機",
+          "expectedEndTime": null
         },
         {
           "name": "12D1",
@@ -295,7 +295,7 @@
           "name": "13D1",
           "floor": 13,
           "type": "dryer",
-          "status": "空機",
+          "status": "運轉結束",
           "expectedEndTime": null
         },
         {
@@ -309,8 +309,8 @@
           "name": "13W1",
           "floor": 13,
           "type": "washer",
-          "status": "運轉中",
-          "expectedEndTime": 1795956616000
+          "status": "空機",
+          "expectedEndTime": null
         }
       ]
     },
@@ -373,8 +373,8 @@
           "name": "16W1",
           "floor": 16,
           "type": "washer",
-          "status": "運轉中",
-          "expectedEndTime": 1795957048000
+          "status": "空機",
+          "expectedEndTime": null
         },
         {
           "name": "16W2",
@@ -399,8 +399,8 @@
           "name": "17W1",
           "floor": 17,
           "type": "washer",
-          "status": "運轉中",
-          "expectedEndTime": 1795956187000
+          "status": "空機",
+          "expectedEndTime": null
         },
         {
           "name": "17W2",
@@ -413,7 +413,7 @@
           "name": "17D1",
           "floor": 17,
           "type": "dryer",
-          "status": "運轉中",
+          "status": "運轉結束",
           "expectedEndTime": null
         }
       ]
